@@ -1,0 +1,112 @@
+# dev
+
+This is the SASE project for Bryan's open-source and personal software-development work
+that has no dedicated project of its own: one-off fixes, tooling and machine questions,
+research, and small side projects. SASE agents launched with `+dev` work here, in
+isolated workspace clones of this repo.
+
+## How this relates to `~/bob/dev.md`
+
+- `~/bob/dev.md` is the `dev` area note in Bryan's Bob (Bugyi's Obsidian) vault. It
+  records what needs doing and why: tasks, statuses, schedules, Work Log entries, and
+  linked `ref/chat/…` reference notes. Dev project notes hang off it through
+  `parent: "[[dev]]"`.
+- This repo is where agents do that work. It holds agent context (`sase/memory/`) and
+  SASE configuration, and it keeps agent outputs — commits, plans, beads, and research
+  reports — in the sidecars.
+- The loop between them is a convention Bryan follows, not an automatic integration:
+  1. A task lands in `dev.md`.
+  2. Bryan launches an agent with `sase run "+dev …"`.
+  3. The agent works in an isolated workspace clone of this repo, and its plans, beads,
+     and research go to the sidecars.
+  4. The outcome goes back on the task in `dev.md`, as a Work Log entry or a `#ref` task
+     linking a `ref/chat/…` reference note.
+
+- This project began as the `dev.md` task `^dev-sase-project` (completed 2026-11-08).
+- The vault is not in this repo; it syncs separately through `bob vault-sync`.
+
+```mermaid
+---
+title: "How do Bob notes, SASE projects, and GitHub repos connect?"
+---
+flowchart TB
+  subgraph VAULT["Bob vault"]
+    direction TB
+    DEVMD["**dev.md**<br/>dev area note"]
+    BOBMD["**bob.md**<br/>bob-cli project note"]
+    SASEMD["**sase.md**<br/>sase project note"]
+  end
+  subgraph PROJECTS["SASE projects"]
+    direction TB
+    PDEV["**+dev**<br/>this project"]
+    PBOB["**+bob-cli**<br/>vault tooling"]
+    PSASE["**+sase**<br/>agent framework"]
+  end
+  subgraph REPOS["GitHub repos"]
+    direction TB
+    RDEV["**bbugyi200/dev**<br/>private, this repo"]
+    RBOB["**bobs-org/bob-cli**<br/>public CLI"]
+    RSASE["**sase-org/sase**<br/>public framework"]
+  end
+  DEVMD -->|"parent of"| BOBMD
+  DEVMD -->|"parent of"| SASEMD
+  DEVMD -->|"work runs in"| PDEV
+  BOBMD -->|"work runs in"| PBOB
+  SASEMD -->|"work runs in"| PSASE
+  PDEV -->|"lives in"| RDEV
+  PBOB -->|"lives in"| RBOB
+  PSASE -->|"lives in"| RSASE
+  classDef focus fill:#E8F1FB,stroke:#3B78C2,stroke-width:1.5px,color:#0F2E52
+  classDef outcome fill:#E7F5EC,stroke:#2E7D4F,stroke-width:1.5px,color:#123D24
+  classDef muted fill:#F3F4F6,stroke:#6B7280,stroke-width:1.5px,color:#1F2937
+  class DEVMD,BOBMD,SASEMD focus
+  class PDEV,PBOB,PSASE outcome
+  class RDEV,RBOB,RSASE muted
+  style VAULT fill:none,stroke:#3B78C2
+  style PROJECTS fill:none,stroke:#2E7D4F
+  style REPOS fill:none,stroke:#6B7280
+```
+
+_Each Bob note tracks work for one SASE project, and each SASE project lives in one
+GitHub repo; dev work without its own project stays in `+dev`._
+
+## Related projects
+
+| Project   | Bob note                   | Repository                                                                                    | How it relates to `dev`                                                                                                                                       |
+| --------- | -------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `bob-cli` | `~/bob/bob.md` (`bob-cli`) | [bobs-org/bob-cli](https://github.com/bobs-org/bob-cli) ([docs](https://bobs-org.github.io/)) | The CLI that owns the vault `dev.md` lives in (capture, tasks, refs, sync, `bob query`). Agents here read `dev.md` through it. Tool changes go to `+bob-cli`. |
+| `sase`    | `~/bob/sase.md`            | [sase-org/sase](https://github.com/sase-org/sase) ([docs](https://sase.sh/))                  | The agent framework that runs this repo (workspaces, memory, plans, beads, sidecars). Framework changes go to `+sase`.                                        |
+| `tailnet` | filed under `dev.md`       | `bbugyi200/tailnet` (private)                                                                 | Versioned config for the tailnet machines (athena, apollo). Host-config changes go to `+tailnet`.                                                             |
+
+Bob is where dev work is _tracked_, and sase is how it gets _done_. This repo is the
+meeting point for dev work too small or too varied for its own repo.
+
+## Choosing a project
+
+- Changing the `bob` CLI or vault tooling → `+bob-cli`.
+- Changing SASE itself → `+sase`.
+- Changing checked-in tailnet machine config → `+tailnet`.
+- Anything else under the dev area (one-off fixes, questions, research, small side
+  projects) → `+dev`.
+- When a `dev.md` task grows into its own project, it gets a Bob project note with
+  `parent: "[[dev]]"` and usually its own repo and SASE project.
+
+## Repository layout
+
+| Path                                                   | What it is                                                           |
+| ------------------------------------------------------ | -------------------------------------------------------------------- |
+| `sase/sase.yml`                                        | Project config (SASE-managed flag, sidecars).                        |
+| `sase/memory/`                                         | Agent memory. Change only with SASE's memory tooling, never by hand. |
+| `AGENTS.md`, `CLAUDE.md`                               | Generated agent instructions; do not edit.                           |
+| `sase/task_types.json`, `sase/artifact_relations.json` | Generated SASE catalogs.                                             |
+| `sase/repos/`                                          | Gitignored checkouts of repos opened with `sase repo open`.          |
+
+## Getting started
+
+```sh
+sase run "+dev <prompt>"
+sase tui
+```
+
+Agents: follow [AGENTS.md](./AGENTS.md). Readers: start with
+[the sase docs](https://sase.sh/) and [the bob docs](https://bobs-org.github.io/).
