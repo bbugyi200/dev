@@ -1,1 +1,21 @@
 is_sase_managed: true
+repos:
+  sidecar:
+    builtin:
+      plans:
+        auto_clone: true
+        auto_sync: true
+        ref:
+          use: builtin@plan
+        visibility: private
+      beads:
+        auto_sync: true
+        visibility: private
+      agents:
+        description: Hidden sidecar that stores commit-associated sase agent data, prompts, and prompt-linked artifacts for this project.
+        visibility: private
+    custom:
+      research:
+        description: Durable SASE research reports and generated media.
+        auto_sync: true
+        visibility: private
