@@ -16,13 +16,20 @@ of this repo.
   SASE configuration. Changes are committed in the repository being changed. Separate
   repositories called sidecars store plans, tracked work items (beads), research reports,
   and published agent records.
-- The loop between them is a convention Bryan follows, not an automatic integration:
+- Bryan still starts the loop by hand, and the `#bob` macro from
+  [bob-sase](https://github.com/bobs-org/bob-sase) names the agent on the task:
   1. A task lands in `dev.md`.
-  2. Bryan launches an agent with `sase run "+dev …"`.
+  2. Bryan launches an agent with `sase run "+dev #bob(dev:<block-id>) …"`, binding the
+     launch to its Bob task. `bob` links the task line to a Bob-owned agent note
+     (`[[agents/<YYYY>/<name>|🤖 <name>]]`), raises the task to In Progress, and stamps
+     a "picked up" Work Log entry. An agent launched without `#bob` is bound afterward
+     with `sase bob bind dev:<block-id> <agent>`.
   3. The agent works in an isolated workspace clone of this repo, and its plans, beads,
-     and research go to the sidecars.
-  4. The outcome goes back on the task in `dev.md`, as a Work Log entry or a `#ref` task
-     linking a `ref/chat/…` reference note.
+     and research go to the sidecars. It never edits the vault.
+  4. The outcome renders through the agent link. The agent ends with a `bob-return`
+     block, the macro records it on the agent note, and in Obsidian a chip after the
+     link shows the agent's state: `● 12m` while it runs, `✓ review · 3` once it returns
+     with three pieces of evidence. Only Bryan settles the task.
 
 - This project began as the `dev.md` task `^dev-sase-project` (completed 2026-11-08).
 - The vault is not in this repo; it syncs separately through `bob vault-sync`.
