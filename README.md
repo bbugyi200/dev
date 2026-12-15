@@ -17,7 +17,7 @@ of this repo.
   repositories called sidecars store plans, tracked work items (beads), research reports,
   and published agent records.
 - Bryan still starts the loop by hand, and the `#bob` macro from
-  [bob-sase](https://github.com/bobs-org/bob-sase) names the agent on the task:
+  [sase-bob](https://github.com/bobs-org/sase-bob) names the agent on the task:
   1. A task lands in `dev.md`.
   2. Bryan launches an agent with `sase run "+dev #bob(dev:<block-id>) …"`, binding the
      launch to its Bob task. `bob` links the task line to a Bob-owned agent note
