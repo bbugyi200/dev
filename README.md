@@ -104,6 +104,28 @@ meeting point for dev work too small or too varied for its own repo.
 - When a `dev.md` task grows into its own project, it gets a Bob project note with
   `parent: "[[dev]]"` and usually its own repo and SASE project.
 
+## Public repository research
+
+The [research index](https://github.com/bbugyi200/dev--research/blob/main/202612/public_repositories.md)
+collects the design choices, alternatives, and tests behind three public repositories.
+
+- **[Roost](https://github.com/bbugyi200/roost)** covers bounded closed-lid sessions,
+  recovery, and the [v0.1.0 acceptance matrix](https://github.com/bbugyi200/dev--research/blob/main/202612/roost_v0_1_0_supervised_followthrough.md).
+- **[nut](https://github.com/bbugyi200/nut)** covers UPS monitoring, configuration
+  review, and restart evidence. The CLI has its own `+nut` project.
+- **[dotfiles](https://github.com/bbugyi200/dotfiles)** covers recording, keyboard
+  overlays, screenshot annotation, clipboard delivery, and connectivity indicators.
+  Its linked checkout is called `chezmoi`.
+
+From `+dev`, start with the index and use the report paths it lists.
+
+```sh
+sase artifact read research:202612/public_repositories.md "Find public design research"
+```
+
+Keep machine-specific configuration, logs, and live acceptance records in the private
+project. Use synthetic examples when writing public reports.
+
 ## Repository layout
 
 | Path                                                   | What it is                                                                                                                                                                                                  |
