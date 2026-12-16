@@ -26,8 +26,9 @@ note's `type:` frontmatter decide how it reaches you.
   `/sase_memory_read` skill, never by opening the file directly.
 - **Memory webs** are keyed collections: a flat descriptor note (`sase/memory/<web>.md`)
   plus a sibling directory of strand files (`sase/memory/<web>/<slug>.md`). A web's
-  descriptor is always inlined into your agent instructions; a strand body never is —
-  read strands on demand with your `/sase_memory_read` skill
+  descriptor is always inlined into your agent instructions; its roster is too unless
+  the web loads its roster on demand (read with `sase memory read roster:<web>`); a
+  strand body never is — read strands on demand with your `/sase_memory_read` skill
   (`sase memory read <web>:<keyword>`, for example `glossary:stitch`).
 
 Memory files are not ordinary files: before you create, edit, or delete any of them — or
@@ -85,18 +86,25 @@ The below files contain detailed reference material. When working in their domai
 MUST use your `/sase_memory_read` skill to review their contents. Do not read canonical
 memory files directly.
 
-1. **`sase/memory/sase_artifacts.md`** - Read before creating, consuming, resolving,
+1. **`sase/memory/public_research_links.md`** - Read before writing, extending, moving,
+   or deleting +dev research that explains a public repository's design (Roost, nut,
+   dotfiles/chezmoi, sase-bob, and others), and before editing such a repository's docs
+   from +dev. Keeps the research index, the repository's docs, and each report linked
+   both ways.
+2. **`sase/memory/sase_artifacts.md`** - Read before creating, consuming, resolving,
    linking, or managing retention for SASE artifact references and indexed files.
-2. **`sase/memory/sase_beads.md`** - Read before creating, updating, closing, or
+3. **`sase/memory/sase_beads.md`** - Read before creating, updating, closing, or
    querying sase beads — bead types and tiers, the status lifecycle agents must never
    hand-edit, task-bead triage, phase-bead description prefixes, and non-cascading
    close, resolution, and note semantics.
 
 ## 3. Memory Webs
 
-Each memory web below is a keyed collection. Its descriptor is always loaded, but a
-strand's body is not: read strands on demand with your `/sase_memory_read` skill, for
-example `sase memory read glossary:stitch -r "<why>"`.
+Each memory web below is a keyed collection. Its descriptor is always loaded with its
+roster unless the descriptor says the roster loads on demand; read those with
+`sase memory read roster:<web>`. A strand's body is not: read strands on demand with
+your `/sase_memory_read` skill, for example
+`sase memory read glossary:stitch -r "<why>"`.
 
 ### 3.1 Task Bead Types (task_types)
 

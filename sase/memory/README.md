@@ -92,8 +92,8 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
 - Type: `core`
 - Parent: `AGENTS.md`
 - Description: No description set.
-- Lines: 75
-- Approx. tokens: 1024
+- Lines: 76
+- Approx. tokens: 1051
 
 ### `sase/memory/task_types.md`
 
@@ -101,6 +101,17 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
 - Description: No description set.
 - Lines: 34
 - Approx. tokens: 310
+
+### `sase/memory/public_research_links.md`
+
+- Type: `reference`
+- Parent: `AGENTS.md`
+- Description: Read before writing, extending, moving, or deleting +dev research that
+  explains a public repository's design (Roost, nut, dotfiles/chezmoi, sase-bob, and
+  others), and before editing such a repository's docs from +dev. Keeps the research
+  index, the repository's docs, and each report linked both ways.
+- Lines: 98
+- Approx. tokens: 1413
 
 ### `sase/memory/sase_artifacts.md`
 
@@ -133,12 +144,12 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
 
 ## Statistics
 
-- Total notes: 5
+- Total notes: 6
 - Core notes: 1
-- Reference notes: 3
+- Reference notes: 4
 - Web descriptor notes: 1
-- Total lines: 409
-- Total approx. tokens: 4996
+- Total lines: 508
+- Total approx. tokens: 6436
 
 ## Commands
 
