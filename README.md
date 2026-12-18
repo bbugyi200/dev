@@ -81,11 +81,17 @@ GitHub repo; dev work without its own project stays in `+dev`._
 
 ## Related projects
 
-| Project   | Bob note                   | Repository                                                                                    | How it relates to `dev`                                                                                                                                       |
-| --------- | -------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `bob-cli` | `~/bob/bob.md` (`bob-cli`) | [bobs-org/bob-cli](https://github.com/bobs-org/bob-cli) ([docs](https://bobs-org.github.io/)) | The CLI that owns the vault `dev.md` lives in (capture, tasks, refs, sync, `bob query`). Agents here read `dev.md` through it. Tool changes go to `+bob-cli`. |
-| `sase`    | `~/bob/sase.md`            | [sase-org/sase](https://github.com/sase-org/sase) ([docs](https://sase.sh/))                  | The agent framework that runs this repo (workspaces, memory, plans, beads, sidecars). Framework changes go to `+sase`.                                        |
-| `tailnet` | filed under `dev.md`       | `bbugyi200/tailnet` (private)                                                                 | Versioned config for the tailnet machines (athena, apollo). Host-config changes go to `+tailnet`.                                                             |
+| Project   | Bob note                   | Repository                                                                                    | How it relates to `dev`                                                                                                                                              |
+| --------- | -------------------------- | --------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `bob-cli` | `~/bob/bob.md` (`bob-cli`) | [bobs-org/bob-cli](https://github.com/bobs-org/bob-cli) ([docs](https://bobs-org.github.io/)) | The CLI that owns the vault `dev.md` lives in (capture, tasks, refs, sync, `bob query`). Agents here read `dev.md` through it. Tool changes go to `+bob-cli`.        |
+| `sase`    | `~/bob/sase.md`            | [sase-org/sase](https://github.com/sase-org/sase) ([docs](https://sase.sh/))                  | The agent framework that runs this repo (workspaces, memory, plans, beads, sidecars). Framework changes go to `+sase`.                                               |
+| `tailnet` | filed under `dev.md`       | [bbugyi200/tailnet](https://github.com/bbugyi200/tailnet) _(private)_                         | Private companion project for host config, fleet monitoring, and work whose transcripts or outputs must stay private. Host-config and private work go to `+tailnet`. |
+
+> [!NOTE] **`bbugyi200/tailnet` is a private repository.** Readers without access
+> will see a GitHub `404` if they follow links to it — it holds host-specific
+> configuration, operational logs, and personal SASE transcripts that cannot be
+> published. Public design write-ups distilled from that work live in
+> [Public repository research](#public-repository-research).
 
 Bob is where dev work is _tracked_, and sase is how it gets _done_. This repo is the
 meeting point for dev work too small or too varied for its own repo.
@@ -95,8 +101,9 @@ meeting point for dev work too small or too varied for its own repo.
 - Changing the `bob` CLI or vault tooling → `+bob-cli`.
 - Changing SASE itself → `+sase`.
 - Changing checked-in tailnet machine config → `+tailnet`.
-- Work whose prompts, transcripts, or outputs must stay private (personal accounts, the
-  Spotify library, mail) → `+tailnet` (private `bbugyi200/tailnet`). Every `+dev`
+- Work whose prompts, transcripts, or outputs must stay private (personal accounts,
+  the Spotify library, mail) → `+tailnet`
+  ([bbugyi200/tailnet](https://github.com/bbugyi200/tailnet), private). Every `+dev`
   prompt, transcript, plan, bead, and research report is published, so `sase spotify`
   refuses `+dev` agents.
 - Anything else under the dev area (one-off fixes, questions, research, small side

@@ -27,8 +27,7 @@ trailers already link the agent record.
 
 Link public editions only. Reports about public code use synthetic examples and omit
 hostnames, machine inventory, logs, personal accounts, and private screenshots. Private
-originals stay in `+tailnet`. Public docs never link `bbugyi200/tailnet`, private
-runbooks, local paths, or `research:` references.
+originals stay in `+tailnet`. Public research reports and covered repository docs never link `bbugyi200/tailnet`, private runbooks, local paths, or `research:` references (`dev`'s own `README.md` is the sole exception, linking `bbugyi200/tailnet` as its private companion project with an explicit access note).
 
 ## Where links go
 
@@ -43,7 +42,7 @@ runbooks, local paths, or `research:` references.
    feature, either a sentence such as "For design background, see the
    [keystroke overlay study](URL)." or a related-reading bullet.
 3. **Report**: opens with a `[repo](implementing file) · YYYY-MM · Public research
-   edition` line and ends with related studies and
+edition` line and ends with related studies and
    `[All topics](<relative path to the index>)`.
 4. **dev README**: its "Public repository research" section names each covered
    repository. Add a bullet when the index gains a heading.

@@ -110,8 +110,8 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
   explains a public repository's design (Roost, nut, dotfiles/chezmoi, sase-bob, and
   others), and before editing such a repository's docs from +dev. Keeps the research
   index, the repository's docs, and each report linked both ways.
-- Lines: 98
-- Approx. tokens: 1413
+- Lines: 97
+- Approx. tokens: 1458
 
 ### `sase/memory/sase_artifacts.md`
 
@@ -148,8 +148,8 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
 - Core notes: 1
 - Reference notes: 4
 - Web descriptor notes: 1
-- Total lines: 508
-- Total approx. tokens: 6436
+- Total lines: 507
+- Total approx. tokens: 6481
 
 ## Commands
 
