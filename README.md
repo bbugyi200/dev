@@ -114,7 +114,7 @@ meeting point for dev work too small or too varied for its own repo.
 ## Public repository research
 
 The [research index](https://github.com/bbugyi200/dev--research/blob/main/202612/public_repositories.md)
-collects the design choices, alternatives, and tests behind four public repositories.
+collects the design choices, alternatives, and tests behind six public repositories.
 
 - **[Roost](https://github.com/bbugyi200/roost)** covers bounded closed-lid sessions,
   recovery, and the [v0.1.0 acceptance matrix](https://github.com/bbugyi200/dev--research/blob/main/202612/roost_v0_1_0_supervised_followthrough.md).
@@ -126,6 +126,11 @@ collects the design choices, alternatives, and tests behind four public reposito
 - **[snipstop](https://github.com/bbugyi200/snipstop)** covers the
   [shared snippet engine design](https://github.com/bbugyi200/dev--research/blob/main/202612/snipstop_shared_snippet_engine/snipstop_public_design.md),
   scoped YAML 1.2 host profiles, UTF-16 golden vectors, and VS Code export.
+- **[bob-cli](https://github.com/bobs-org/bob-cli)** covers resolving agent evidence
+  against hosted repositories and storing verified, pinned links as renderer-owned
+  suffixes in Bob notes.
+- **[sase-bob](https://github.com/bobs-org/sase-bob)** covers enriching agent evidence
+  during harvest and repairing existing links with a dry-run-first relink command.
 
 From `+dev`, start with the index and use the report paths it lists.
 
