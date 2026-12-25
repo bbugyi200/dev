@@ -85,9 +85,9 @@ GitHub repo; dev work without its own project stays in `+dev`._
 | --------- | -------------------------- | --------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `bob-cli` | `~/bob/bob.md` (`bob-cli`) | [bobs-org/bob-cli](https://github.com/bobs-org/bob-cli) ([docs](https://bobs-org.github.io/)) | The CLI that owns the vault `dev.md` lives in (capture, tasks, refs, sync, `bob query`). Agents here read `dev.md` through it. Tool changes go to `+bob-cli`.        |
 | `sase`    | `~/bob/sase.md`            | [sase-org/sase](https://github.com/sase-org/sase) ([docs](https://sase.sh/))                  | The agent framework that runs this repo (workspaces, memory, plans, beads, sidecars). Framework changes go to `+sase`.                                               |
-| `tailnet` | filed under `dev.md`       | [bbugyi200/tailnet](https://github.com/bbugyi200/tailnet) _(private)_                         | Private companion project for host config, fleet monitoring, and work whose transcripts or outputs must stay private. Host-config and private work go to `+tailnet`. |
+| `fleet`   | `~/bob/fleet.md`           | [bbugyi200/fleet](https://github.com/bbugyi200/fleet) _(private)_                             | Private companion project for host config, fleet monitoring, and work whose transcripts or outputs must stay private. Host-config and private work go to `+fleet`.   |
 
-> [!NOTE] **`bbugyi200/tailnet` is a private repository.** Readers without access
+> [!NOTE] **`bbugyi200/fleet` is a private repository.** Readers without access
 > will see a GitHub `404` if they follow links to it — it holds host-specific
 > configuration, operational logs, and personal SASE transcripts that cannot be
 > published. Public design write-ups distilled from that work live in
@@ -100,10 +100,10 @@ meeting point for dev work too small or too varied for its own repo.
 
 - Changing the `bob` CLI or vault tooling → `+bob-cli`.
 - Changing SASE itself → `+sase`.
-- Changing checked-in tailnet machine config → `+tailnet`.
+- Changing checked-in config for Bryan's machines → `+fleet`.
 - Work whose prompts, transcripts, or outputs must stay private (personal accounts,
-  the Spotify library, mail) → `+tailnet`
-  ([bbugyi200/tailnet](https://github.com/bbugyi200/tailnet), private). Every `+dev`
+  the Spotify library, mail) → `+fleet`
+  ([bbugyi200/fleet](https://github.com/bbugyi200/fleet), private). Every `+dev`
   prompt, transcript, plan, bead, and research report is published, so `sase spotify`
   refuses `+dev` agents.
 - Anything else under the dev area (one-off fixes, questions, research, small side

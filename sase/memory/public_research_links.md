@@ -27,7 +27,7 @@ trailers already link the agent record.
 
 Link public editions only. Reports about public code use synthetic examples and omit
 hostnames, machine inventory, logs, personal accounts, and private screenshots. Private
-originals stay in `+tailnet`. Public research reports and covered repository docs never link `bbugyi200/tailnet`, private runbooks, local paths, or `research:` references (`dev`'s own `README.md` is the sole exception, linking `bbugyi200/tailnet` as its private companion project with an explicit access note).
+originals stay in `+fleet`. Public research reports and covered repository docs never link `bbugyi200/fleet`, private runbooks, local paths, or `research:` references (`dev`'s own `README.md` is the sole exception, linking `bbugyi200/fleet` as its private companion project with an explicit access note).
 
 ## Where links go
 

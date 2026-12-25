@@ -111,7 +111,7 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
   others), and before editing such a repository's docs from +dev. Keeps the research
   index, the repository's docs, and each report linked both ways.
 - Lines: 97
-- Approx. tokens: 1457
+- Approx. tokens: 1455
 
 ### `sase/memory/sase_artifacts.md`
 
@@ -130,8 +130,8 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
   types and tiers, the status lifecycle agents must never hand-edit, task-bead triage,
   phase-bead description prefixes, and non-cascading close, resolution, and note
   semantics.
-- Lines: 157
-- Approx. tokens: 2136
+- Lines: 160
+- Approx. tokens: 2192
 
 ### `sase/memory/sase_sizes.md`
 
@@ -148,8 +148,8 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
 - Core notes: 1
 - Reference notes: 4
 - Web descriptor notes: 1
-- Total lines: 521
-- Total approx. tokens: 6713
+- Total lines: 524
+- Total approx. tokens: 6767
 
 ## Commands
 
