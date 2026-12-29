@@ -111,7 +111,7 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
   others), and before editing such a repository's docs from +dev. Keeps the research
   index, the repository's docs, and each report linked both ways.
 - Lines: 97
-- Approx. tokens: 1455
+- Approx. tokens: 1456
 
 ### `sase/memory/sase_artifacts.md`
 
@@ -149,7 +149,7 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
 - Reference notes: 4
 - Web descriptor notes: 1
 - Total lines: 525
-- Total approx. tokens: 6785
+- Total approx. tokens: 6786
 
 ## Commands
 

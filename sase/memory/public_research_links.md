@@ -10,7 +10,7 @@ description:
 
 # Public Repository Research Links
 
-Every `+dev` research report is published in the public `bbugyi200/dev--research`
+Every `+dev` research report is published in the public `bugyi-life/dev--research`
 repository. When a report explains why a public repository works the way it does,
 readers of that repository should reach it from the page where they learn the feature,
 and the report should point back to the code. Work that adds, moves, or removes such a
@@ -27,7 +27,7 @@ trailers already link the agent record.
 
 Link public editions only. Reports about public code use synthetic examples and omit
 hostnames, machine inventory, logs, personal accounts, and private screenshots. Private
-originals stay in `+fleet`. Public research reports and covered repository docs never link `bbugyi200/fleet`, private runbooks, local paths, or `research:` references (`dev`'s own `README.md` is the sole exception, linking `bbugyi200/fleet` as its private companion project with an explicit access note).
+originals stay in `+fleet`. Public research reports and covered repository docs never link `bugyi-life/fleet`, private runbooks, local paths, or `research:` references (`dev`'s own `README.md` is the sole exception, linking `bugyi-life/fleet` as its private companion project with an explicit access note).
 
 ## Where links go
 
@@ -50,7 +50,7 @@ edition` line and ends with related studies and
 ## Link rules
 
 - Public docs use full URLs,
-  `https://github.com/bbugyi200/dev--research/blob/main/<path>`, so they render without
+  `https://github.com/bugyi-life/dev--research/blob/main/<path>`, so they render without
   SASE. Links inside the research repository stay relative.
 - Link text names what the reader learns, never "here" or a bare filename.
 - Links belong in prose or related-reading lists, not command blocks, warnings, numbered

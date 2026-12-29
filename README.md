@@ -53,7 +53,7 @@ flowchart TB
   end
   subgraph REPOS["GitHub repos"]
     direction TB
-    RDEV["**bbugyi200/dev**<br/>public, this repo"]
+    RDEV["**bugyi-life/dev**<br/>public, this repo"]
     RBOB["**bobs-org/bob-cli**<br/>public CLI"]
     RSASE["**sase-org/sase**<br/>public framework"]
   end
@@ -85,9 +85,9 @@ GitHub repo; dev work without its own project stays in `+dev`._
 | --------- | -------------------------- | --------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `bob-cli` | `~/bob/bob.md` (`bob-cli`) | [bobs-org/bob-cli](https://github.com/bobs-org/bob-cli) ([docs](https://bobs-org.github.io/)) | The CLI that owns the vault `dev.md` lives in (capture, tasks, refs, sync, `bob query`). Agents here read `dev.md` through it. Tool changes go to `+bob-cli`.        |
 | `sase`    | `~/bob/sase.md`            | [sase-org/sase](https://github.com/sase-org/sase) ([docs](https://sase.sh/))                  | The agent framework that runs this repo (workspaces, memory, plans, beads, sidecars). Framework changes go to `+sase`.                                               |
-| `fleet`   | `~/bob/fleet.md`           | [bbugyi200/fleet](https://github.com/bbugyi200/fleet) _(private)_                             | Private companion project for host config, fleet monitoring, and work whose transcripts or outputs must stay private. Host-config and private work go to `+fleet`.   |
+| `fleet`   | `~/bob/fleet.md`           | [bugyi-life/fleet](https://github.com/bugyi-life/fleet) _(private)_                           | Private companion project for host config, fleet monitoring, and work whose transcripts or outputs must stay private. Host-config and private work go to `+fleet`.   |
 
-> [!NOTE] **`bbugyi200/fleet` is a private repository.** Readers without access
+> [!NOTE] **`bugyi-life/fleet` is a private repository.** Readers without access
 > will see a GitHub `404` if they follow links to it — it holds host-specific
 > configuration, operational logs, and personal SASE transcripts that cannot be
 > published. Public design write-ups distilled from that work live in
@@ -103,7 +103,7 @@ meeting point for dev work too small or too varied for its own repo.
 - Changing checked-in config for Bryan's machines → `+fleet`.
 - Work whose prompts, transcripts, or outputs must stay private (personal accounts,
   the Spotify library, mail) → `+fleet`
-  ([bbugyi200/fleet](https://github.com/bbugyi200/fleet), private). Every `+dev`
+  ([bugyi-life/fleet](https://github.com/bugyi-life/fleet), private). Every `+dev`
   prompt, transcript, plan, bead, and research report is published, so `sase spotify`
   refuses `+dev` agents.
 - Anything else under the dev area (one-off fixes, questions, research, small side
@@ -113,18 +113,18 @@ meeting point for dev work too small or too varied for its own repo.
 
 ## Public repository research
 
-The [research index](https://github.com/bbugyi200/dev--research/blob/main/202612/public_repositories.md)
+The [research index](https://github.com/bugyi-life/dev--research/blob/main/202612/public_repositories.md)
 collects the design choices, alternatives, and tests behind six public repositories.
 
 - **[Roost](https://github.com/bbugyi200/roost)** covers bounded closed-lid sessions,
-  recovery, and the [v0.1.0 acceptance matrix](https://github.com/bbugyi200/dev--research/blob/main/202612/roost_v0_1_0_supervised_followthrough.md).
+  recovery, and the [v0.1.0 acceptance matrix](https://github.com/bugyi-life/dev--research/blob/main/202612/roost_v0_1_0_supervised_followthrough.md).
 - **[nut](https://github.com/bbugyi200/nut)** covers UPS monitoring, configuration
   review, and restart evidence. The CLI has its own `+nut` project.
 - **[dotfiles](https://github.com/bbugyi200/dotfiles)** covers recording, keyboard
   overlays, screenshot annotation, clipboard delivery, and connectivity indicators.
   Its linked checkout is called `chezmoi`.
 - **[snipstop](https://github.com/bbugyi200/snipstop)** covers the
-  [shared snippet engine design](https://github.com/bbugyi200/dev--research/blob/main/202612/snipstop_shared_snippet_engine/snipstop_public_design.md),
+  [shared snippet engine design](https://github.com/bugyi-life/dev--research/blob/main/202612/snipstop_shared_snippet_engine/snipstop_public_design.md),
   scoped YAML 1.2 host profiles, UTF-16 golden vectors, and VS Code export.
 - **[bob-cli](https://github.com/bobs-org/bob-cli)** covers resolving agent evidence
   against hosted repositories and storing verified, pinned links as renderer-owned
