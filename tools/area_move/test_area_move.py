@@ -166,6 +166,8 @@ class Home:
             self.clone(f"bbugyi200/gtd--{role}", self.primary / "sase/repos" / role)
         for role in ("agents", "beads", "plans"):
             self.clone(f"bbugyi200/gtd--{role}", self.projects / KEY / "repos" / role)
+        self.store = self.projects / KEY / "repos" / "attachments-private"
+        self.clone("bbugyi200/gtd--attachments-private", self.store, "--bare")
         self.workspaces("bbugyi200/gtd", self.primary, self.old, (10, 11))
         self.workspaces("acme/tool", self.other, self.root / "acme" / "tool", (10,))
         for num in (10, 11):
@@ -188,9 +190,9 @@ class Home:
             text=True,
         ).stdout.strip()
 
-    def clone(self, repo: str, where: Path) -> None:
+    def clone(self, repo: str, where: Path, *args: str) -> None:
         where.parent.mkdir(parents=True, exist_ok=True)
-        self.git("clone", "-q", f"git@github.com:{repo}.git", str(where))
+        self.git("clone", "-q", *args, f"git@github.com:{repo}.git", str(where))
 
     def project(self, key: str, name: str, primary: Path, extra: str = "") -> None:
         path = self.projects / key / f"{key}.sase"
@@ -261,7 +263,8 @@ class Home:
                 for name in files:
                     path = Path(folder) / name
                     if name in ("registry.json", "checkout.json", "sdd-store.json") or (
-                        name == "config" and folder.endswith(".git")
+                        name == "config"
+                        and (folder.endswith(".git") or "HEAD" in files)
                     ):
                         found[str(path)] = path.read_text()
                 dirs[:] = [d for d in dirs if d not in ("objects", "hooks", "refs")]
@@ -295,7 +298,7 @@ class SwitchTest(Case):
         before = self.home.snapshot()
         out = self.passes(self.home.tool("switch"))
         self.assertIn(
-            "SUMMARY gtd: preview only, 14 clones to repoint, 0 problems", out
+            "SUMMARY gtd: preview only, 15 clones to repoint, 0 problems", out
         )
         self.assertEqual(self.home.snapshot(), before)
         self.assertFalse((self.home.home / "sase-calls").exists())
@@ -338,6 +341,10 @@ class SwitchTest(Case):
         )
         self.assertEqual(
             home.origin(home.by_ref), "git@github.com:bbugyi200/gtd--research.git"
+        )
+        self.assertEqual(
+            home.origin(home.store),
+            "git@github.com:bugyi-life/gtd--attachments-private.git",
         )
         store = (home.primary / ".sase" / "sdd-store.json").read_text()
         self.assertNotIn("bbugyi200", store)

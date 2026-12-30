@@ -345,7 +345,9 @@ def git_config_path(clone: Path) -> Path | None:
     if dot_git.is_dir():
         return dot_git / "config"
     if not dot_git.is_file():
-        return None
+        # SASE keeps attachment stores as bare repos, with the config at the top.
+        bare = (clone / "HEAD").is_file() and (clone / "objects").is_dir()
+        return clone / "config" if bare else None
     done = git(
         "-C", str(clone), "rev-parse", "--path-format=absolute", "--git-common-dir"
     )
