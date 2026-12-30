@@ -114,7 +114,7 @@ meeting point for dev work too small or too varied for its own repo.
 ## Public repository research
 
 The [research index](https://github.com/bugyi-life/dev--research/blob/main/202612/public_repositories.md)
-collects the design choices, alternatives, and tests behind six public repositories.
+collects the design choices, alternatives, and tests behind seven public repositories.
 
 - **[Roost](https://github.com/bbugyi200/roost)** covers bounded closed-lid sessions,
   recovery, and the [v0.1.0 acceptance matrix](https://github.com/bugyi-life/dev--research/blob/main/202612/roost_v0_1_0_supervised_followthrough.md).
@@ -129,8 +129,12 @@ collects the design choices, alternatives, and tests behind six public repositor
 - **[bob-cli](https://github.com/bobs-org/bob-cli)** covers resolving agent evidence
   against hosted repositories and storing verified, pinned links as renderer-owned
   suffixes in Bob notes.
-- **[sase-bob](https://github.com/bobs-org/sase-bob)** covers enriching agent evidence
-  during harvest and repairing existing links with a dry-run-first relink command.
+- **[bob-plugins](https://github.com/bobs-org/bob-plugins)** covers reading an agent's
+  plan, changing its decisions, and approving it inside the Agent Card in Obsidian.
+- **[sase-bob](https://github.com/bobs-org/sase-bob)** covers the
+  [design of the agent loop](https://github.com/bugyi-life/dev--research/blob/main/202612/bob_sase_agent_loop/bob_sase_agent_loop_public_design.md),
+  enriching agent evidence during harvest, and repairing existing links with a
+  dry-run-first relink command.
 
 From `+dev`, start with the index and use the report paths it lists.
 
