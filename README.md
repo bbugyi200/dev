@@ -114,8 +114,10 @@ meeting point for dev work too small or too varied for its own repo.
 ## Public repository research
 
 The [research index](https://github.com/bugyi-life/dev--research/blob/main/202612/public_repositories.md)
-collects the design choices, alternatives, and tests behind seven public repositories.
+collects the design choices, alternatives, and tests behind eight public repositories.
 
+- **[sase](https://github.com/sase-org/sase)** covers which agents hear a change to a
+  bead, and why only one of them returns the task.
 - **[Roost](https://github.com/bbugyi200/roost)** covers bounded closed-lid sessions,
   recovery, and the [v0.1.0 acceptance matrix](https://github.com/bugyi-life/dev--research/blob/main/202612/roost_v0_1_0_supervised_followthrough.md).
 - **[nut](https://github.com/bbugyi200/nut)** covers UPS monitoring, configuration
