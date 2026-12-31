@@ -130,8 +130,8 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
   types and tiers, the status lifecycle agents must never hand-edit, task-bead triage,
   phase-bead description prefixes, and non-cascading close, resolution, and note
   semantics.
-- Lines: 161
-- Approx. tokens: 2210
+- Lines: 162
+- Approx. tokens: 2211
 
 ### `sase/memory/sase_sizes.md`
 
@@ -148,8 +148,8 @@ strand inherits no `type:` of its own and never inlines into `AGENTS.md`.
 - Core notes: 1
 - Reference notes: 4
 - Web descriptor notes: 1
-- Total lines: 525
-- Total approx. tokens: 6786
+- Total lines: 526
+- Total approx. tokens: 6787
 
 ## Commands
 
